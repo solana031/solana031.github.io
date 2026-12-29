@@ -1,0 +1,46 @@
+.experiment {
+  margin: 2rem 0;
+  padding: clamp(14px, 3vw, 30px);
+  border-radius: 22px;
+  background: #102b24;
+  color: #f5faf3;
+  overflow: hidden;
+}
+.experiment img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  transform: translate(var(--x,0px),var(--y,0px)) scale(1.02);
+  transition: transform .3s ease;
+}
+.experiment .steps {
+  margin: 1.3rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 8px;
+}
+.experiment button {
+  font: inherit;
+  font-weight: 650;
+  font-size: .92rem;
+  padding: .8rem;
+  border: 1px solid #6c9085;
+  background: #193e34;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.experiment button[aria-pressed=true] { background:#d3ec85; color:#102b24; }
+.experiment button:focus-visible {outline:3px solid white;outline-offset:3px}
+.experiment output {display:block;margin-top:1rem;font-size:1.12rem}
+.experiment .track {height:4px;background:#416458;overflow:hidden;border-radius:4px}
+.experiment .track span {display:block;width:33.333%;height:100%;background:#d3ec85;transition:transform .35s ease}
+.experiment[data-step="1"] .track span {transform:translateX(100%)}
+.experiment[data-step="2"] .track span {transform:translateX(200%)}
+.experiment .demo {display:flex;align-items:center;justify-content:center;min-height:110px;gap:12px;flex-wrap:wrap}
+.experiment .demo span {padding:8px 14px;border:1px solid #6c9085;border-radius:10px;transition:transform .35s,background .35s}
+.experiment .demo .current {transform:translateY(-5px);color:#102b24;background:#d3ec85}
+@media(max-width:520px){.experiment .steps{grid-template-columns:1fr}.experiment .track{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.experiment *{transition:none!important;animation:none!important}.experiment img,.experiment .demo .current{transform:none}}
+pre { max-width:100%; overflow:auto; } pre code { white-space:pre-wrap; overflow-wrap:anywhere; }

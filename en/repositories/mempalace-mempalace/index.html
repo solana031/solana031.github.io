@@ -6,10 +6,17 @@
 <link rel="canonical" href="https://www.reposnews.com/en/repositories/mempalace-mempalace/">
 <link rel="alternate" hreflang="es" href="https://www.reposnews.com/es/repositorios/mempalace-mempalace/"><link rel="alternate" hreflang="en" href="https://www.reposnews.com/en/repositories/mempalace-mempalace/">
 <link rel="icon" href="/media/reposnews/favicon.svg"><link rel="stylesheet" href="/media/reposnews/editorial.css"><link rel="stylesheet" href="/media/reposnews/directory.css">
-</head><body><main class="directory">
+<link rel="stylesheet" href="/media/reposnews/experimento.css"><script defer src="/media/reposnews/experimento.js"></script></head><body><main class="directory">
 <nav><a href="/en/">ReposNews</a> · <a href="/en/repositories/">Repositories</a> · <a href="/es/repositorios/mempalace-mempalace/" lang="es">Español</a></nav>
 <article class="article-body" style="max-width:760px;overflow-wrap:anywhere;line-height:1.75">
-<h1>MemPalace · Search local documents for decisions</h1><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
+<h1>MemPalace · Search local documents for decisions</h1><section class="experiment" aria-label="Explore the example" data-details="[&quot;Start with Team note&quot;,&quot;Team note → Search SQLite&quot;,&quot;Team note → Search SQLite → “We chose SQLite”&quot;]">
+      <h2>Explore the example</h2>
+      <img src="/media/reposnews/caso-mempalace-mempalace.webp" width="960" height="480" loading="lazy" alt="Team note → Search SQLite → “We chose SQLite”">
+      <div class="demo" aria-hidden="true"><span>Team note</span> → <span>Search SQLite</span> → <span>“We chose SQLite”</span></div>
+      <div class="track" aria-hidden="true"><span></span></div>
+      <div class="steps"><button type="button" aria-pressed="true">Team note</button><button type="button" aria-pressed="false">Search SQLite</button><button type="button" aria-pressed="false">“We chose SQLite”</button></div>
+      <output aria-live="polite">Start with Team note</output>
+    </section><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
 <p>MemPalace indexes document excerpts for search. Project notes can help you recover the reasons behind an old decision.</p>
 <h2>Installation</h2><p>Create a Python virtual environment and run pip install mempalace. Prepare a test folder with two text files.</p><p><a href="https://github.com/MemPalace/mempalace#install">Setup documentation</a></p>
 <h2>Suggested test</h2><p>Write that the team chose SQLite for the prototype. Run mempalace mine ./prueba and then mempalace search &quot;SQLite&quot;. Check whether the retrieved excerpt explains the decision.</p>

@@ -6,10 +6,17 @@
 <link rel="canonical" href="https://www.reposnews.com/es/repositorios/dani-garcia-vaultwarden/">
 <link rel="alternate" hreflang="es" href="https://www.reposnews.com/es/repositorios/dani-garcia-vaultwarden/"><link rel="alternate" hreflang="en" href="https://www.reposnews.com/en/repositories/dani-garcia-vaultwarden/">
 <link rel="icon" href="/media/reposnews/favicon.svg"><link rel="stylesheet" href="/media/reposnews/editorial.css"><link rel="stylesheet" href="/media/reposnews/directory.css">
-</head><body><main class="directory">
+<link rel="stylesheet" href="/media/reposnews/experimento.css"><script defer src="/media/reposnews/experimento.js"></script></head><body><main class="directory">
 <nav><a href="/es/">ReposNews</a> · <a href="/es/repositories/">Repositorios</a> · <a href="/en/repositories/dani-garcia-vaultwarden/" lang="en">English</a></nav>
 <article class="article-body" style="max-width:760px;overflow-wrap:anywhere;line-height:1.75">
-<h1>Vaultwarden · Alojar una bóveda compatible con Bitwarden</h1><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
+<h1>Vaultwarden · Alojar una bóveda compatible con Bitwarden</h1><section class="experiment" aria-label="Explora el ejemplo" data-details="[&quot;Punto de partida · Entrada de prueba&quot;,&quot;Entrada de prueba → Sincronizar&quot;,&quot;Entrada de prueba → Sincronizar → Verificar copia&quot;]">
+      <h2>Explora el ejemplo</h2>
+      <img src="/media/reposnews/caso-dani-garcia-vaultwarden.webp" width="960" height="480" loading="lazy" alt="Entrada de prueba → Sincronizar → Verificar copia">
+      <div class="demo" aria-hidden="true"><span>Entrada de prueba</span> → <span>Sincronizar</span> → <span>Verificar copia</span></div>
+      <div class="track" aria-hidden="true"><span></span></div>
+      <div class="steps"><button type="button" aria-pressed="true">Entrada de prueba</button><button type="button" aria-pressed="false">Sincronizar</button><button type="button" aria-pressed="false">Verificar copia</button></div>
+      <output aria-live="polite">Punto de partida · Entrada de prueba</output>
+    </section><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
 <p>Vaultwarden implementa la API que utilizan los clientes de Bitwarden para sincronizar la bóveda entre dispositivos. El administrador gestiona el servidor y las copias.</p>
 <h2>Instalación</h2><p>Sigue la instalación con contenedor de la documentación. Monta un volumen persistente en /data y configura HTTPS delante del servicio local.</p><p><a href="https://github.com/dani-garcia/vaultwarden/wiki">Documentación de instalación</a></p>
 <h2>Prueba propuesta</h2><p>Con una cuenta de prueba, crea una entrada ficticia y sincronízala con un segundo cliente. Reinicia el contenedor y comprueba que la entrada persiste. Ensaya la restauración antes de migrar.</p>

@@ -6,10 +6,17 @@
 <link rel="canonical" href="https://www.reposnews.com/en/repositories/dani-garcia-vaultwarden/">
 <link rel="alternate" hreflang="es" href="https://www.reposnews.com/es/repositorios/dani-garcia-vaultwarden/"><link rel="alternate" hreflang="en" href="https://www.reposnews.com/en/repositories/dani-garcia-vaultwarden/">
 <link rel="icon" href="/media/reposnews/favicon.svg"><link rel="stylesheet" href="/media/reposnews/editorial.css"><link rel="stylesheet" href="/media/reposnews/directory.css">
-</head><body><main class="directory">
+<link rel="stylesheet" href="/media/reposnews/experimento.css"><script defer src="/media/reposnews/experimento.js"></script></head><body><main class="directory">
 <nav><a href="/en/">ReposNews</a> · <a href="/en/repositories/">Repositories</a> · <a href="/es/repositorios/dani-garcia-vaultwarden/" lang="es">Español</a></nav>
 <article class="article-body" style="max-width:760px;overflow-wrap:anywhere;line-height:1.75">
-<h1>Vaultwarden · Host a Bitwarden-compatible vault</h1><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
+<h1>Vaultwarden · Host a Bitwarden-compatible vault</h1><section class="experiment" aria-label="Explore the example" data-details="[&quot;Start with Test entry&quot;,&quot;Test entry → Sync&quot;,&quot;Test entry → Sync → Check backup&quot;]">
+      <h2>Explore the example</h2>
+      <img src="/media/reposnews/caso-dani-garcia-vaultwarden.webp" width="960" height="480" loading="lazy" alt="Test entry → Sync → Check backup">
+      <div class="demo" aria-hidden="true"><span>Test entry</span> → <span>Sync</span> → <span>Check backup</span></div>
+      <div class="track" aria-hidden="true"><span></span></div>
+      <div class="steps"><button type="button" aria-pressed="true">Test entry</button><button type="button" aria-pressed="false">Sync</button><button type="button" aria-pressed="false">Check backup</button></div>
+      <output aria-live="polite">Start with Test entry</output>
+    </section><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
 <p>Vaultwarden implements the API Bitwarden clients use to sync a vault across devices. The administrator manages the server and backups.</p>
 <h2>Installation</h2><p>Follow the documented container setup. Mount persistent storage at /data and configure HTTPS in front of the local service.</p><p><a href="https://github.com/dani-garcia/vaultwarden/wiki">Setup documentation</a></p>
 <h2>Suggested test</h2><p>Create a dummy entry in a test account and sync it to a second client. Restart the container and verify persistence. Test recovery before migrating.</p>
