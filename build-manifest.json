@@ -1,19 +1,25 @@
 {
   "status": "STATIC_HOST_READY",
-  "published_articles": 83,
-  "es": 83,
-  "en": 83,
+  "published_articles": 84,
+  "es": 84,
+  "en": 84,
   "assets": 52,
-  "pages": 179,
+  "pages": 181,
   "backend_required": false,
   "schema": 1,
   "source_revision": "061c7125a104f79176d3660f0e2f4b710821f1860e21d951c882043ce129a4bf",
   "source_commit": "7ef2d86250063d7140afe2005e4ab2e3a5134c50",
   "primary_status": "PRIMARY_PUBLISHED",
-  "published_articles_count": 83,
+  "published_articles_count": 84,
   "request_nonce": "acea2ddc9623023db279e2b5",
   "source_hash": "061c7125a104f79176d3660f0e2f4b710821f1860e21d951c882043ce129a4bf",
   "articles": [
+    {
+      "id": "nvlabs-sana",
+      "es": "/es/repositorios/nvlabs-sana/",
+      "en": "/en/repositories/nvlabs-sana/",
+      "revision": "c4c706b719e23358fbc14039cbe7bc3b9818bd6a1f0eb1f3ad1e767bb17ddd32"
+    },
     {
       "id": "heydamir-unslop",
       "es": "/es/repositorios/heydamir-unslop/",
