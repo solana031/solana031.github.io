@@ -6,21 +6,21 @@
 <link rel="canonical" href="https://www.reposnews.com/es/repositorios/boykopovar-anyps5/">
 <link rel="alternate" hreflang="es" href="https://www.reposnews.com/es/repositorios/boykopovar-anyps5/"><link rel="alternate" hreflang="en" href="https://www.reposnews.com/en/repositories/boykopovar-anyps5/">
 <link rel="icon" href="/media/reposnews/favicon.svg"><link rel="stylesheet" href="/media/reposnews/editorial.css"><link rel="stylesheet" href="/media/reposnews/directory.css">
-<link rel="stylesheet" href="/media/reposnews/experimento.css"><script defer src="/media/reposnews/experimento.js"></script></head><body><main class="directory">
+<link rel="stylesheet" href="/media/reposnews/experimento.css"><script defer src="/media/reposnews/experimento.js"></script><link rel="stylesheet" href="/media/reposnews/lectura.css"><script defer src="/media/reposnews/lectura.js"></script></head><body class="reading"><main class="directory">
 <nav><a href="/es/">ReposNews</a> · <a href="/es/repositories/">Repositorios</a> · <a href="/en/repositories/boykopovar-anyps5/" lang="en">English</a></nav>
-<article class="article-body" style="max-width:760px;overflow-wrap:anywhere;line-height:1.75">
-<h1>AnyPS5 · Comprobar el enlazador sin ejecutar un juego</h1><section class="experiment" aria-label="Explora el ejemplo" data-details="[&quot;Punto de partida · Código&quot;,&quot;Código → Compilar&quot;,&quot;Código → Compilar → Leer informe&quot;]">
+<article class="article-body quick"><nav class="reading-index" aria-label="En esta guía"><a href="#parte-0">Instalación</a><a href="#parte-1">Prueba propuesta</a><a href="#parte-2">Qué tener en cuenta</a><a href="#demo">Ejemplo interactivo</a></nav>
+<h1>AnyPS5 · Comprobar el enlazador sin ejecutar un juego</h1><img class="guide-art" src="/media/reposnews/caso-boykopovar-anyps5.webp" width="960" height="480" loading="lazy" alt="Código → Compilar → Leer informe"><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
+<p>AnyPS5 investiga la traducción de programas de PS5 para equipos de escritorio. Su conjunto de pruebas del enlazador permite estudiar una parte del proyecto sin instalar juegos.</p>
+<h2 id="parte-0">Instalación</h2><p>Clona boykopovar/AnyPS5 y prepara CMake, Ninja y el compilador indicado en BUILD.md. Desde la raíz ejecuta cmake -S . -B build-relinker -G Ninja -DCMAKE_BUILD_TYPE=Release -DANYPS5_RELINKER_ONLY=ON -DBUILD_TESTING=ON.</p><p><a href="https://github.com/boykopovar/AnyPS5#readme">Documentación de instalación</a></p>
+<h2 id="parte-1">Prueba propuesta</h2><section class="experiment" id="demo" data-project="boykopovar-anyps5" aria-label="Explora el ejemplo" data-details="[&quot;Punto de partida · Código&quot;,&quot;Código → Compilar&quot;,&quot;Código → Compilar → Leer informe&quot;]">
       <h2>Explora el ejemplo</h2>
-      <img src="/media/reposnews/caso-boykopovar-anyps5.webp" width="960" height="480" loading="lazy" alt="Código → Compilar → Leer informe">
+      
       <div class="demo" aria-hidden="true"><span>Código</span> → <span>Compilar</span> → <span>Leer informe</span></div>
       <div class="track" aria-hidden="true"><span></span></div>
       <div class="steps"><button type="button" aria-pressed="true">Código</button><button type="button" aria-pressed="false">Compilar</button><button type="button" aria-pressed="false">Leer informe</button></div>
       <output aria-live="polite">Punto de partida · Código</output>
-    </section><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
-<p>AnyPS5 investiga la traducción de programas de PS5 para equipos de escritorio. Su conjunto de pruebas del enlazador permite estudiar una parte del proyecto sin instalar juegos.</p>
-<h2>Instalación</h2><p>Clona boykopovar/AnyPS5 y prepara CMake, Ninja y el compilador indicado en BUILD.md. Desde la raíz ejecuta cmake -S . -B build-relinker -G Ninja -DCMAKE_BUILD_TYPE=Release -DANYPS5_RELINKER_ONLY=ON -DBUILD_TESTING=ON.</p><p><a href="https://github.com/boykopovar/AnyPS5#readme">Documentación de instalación</a></p>
-<h2>Prueba propuesta</h2><p>Ejecuta cmake --build build-relinker y después ctest --test-dir build-relinker --output-on-failure. Anota el número de pruebas y revisa el nombre de cualquier fallo. Esta variante no necesita GPU ni submódulos.</p>
-<h2>Qué tener en cuenta</h2><p>El resultado solo mide el enlazador. Consulta la lista de compatibilidad para cada título y evita extrapolar el resultado a un lanzamiento futuro.</p>
+    </section><p>Ejecuta cmake --build build-relinker y después ctest --test-dir build-relinker --output-on-failure. Anota el número de pruebas y revisa el nombre de cualquier fallo. Esta variante no necesita GPU ni submódulos.</p>
+<h2 id="parte-2">Qué tener en cuenta</h2><p>El resultado solo mide el enlazador. Consulta la lista de compatibilidad para cada título y evita extrapolar el resultado a un lanzamiento futuro.</p>
 <p><a href="https://github.com/boykopovar/AnyPS5">boykopovar/AnyPS5</a> · <a href="https://boykopovar.github.io/AnyPS5/progress.html">Demostración o material del proyecto</a></p>
 <p>Revisión documental. El ejercicio es una propuesta para comprobar el funcionamiento.</p></article>
 <footer><a href="/es/about/">Acerca de</a> · <a href="/es/contact/">Contacto</a> · <a href="/es/privacy/">Privacidad</a> · <a href="/es/cookies/">Cookies</a> · <a href="/es/legal/">Legal</a></footer>

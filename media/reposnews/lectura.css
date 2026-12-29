@@ -1,0 +1,89 @@
+body.reading {
+  --ink:#132a29;
+  --paper:#f0f3ee;
+  background:linear-gradient(125deg,#dceae4,transparent 36rem),var(--paper);
+}
+.reading main,.reading .article,.reading .article-header,.reading .article-body {
+  max-width:1420px;
+}
+.reading main {padding:clamp(18px,4vw,60px)}
+.reading .directory>nav,.reading .breadcrumb {margin-bottom:28px}
+.reading h1 {
+  max-width:19ch;
+  font-size:clamp(2.2rem,4.6vw,4.7rem);
+  line-height:1.04;
+  letter-spacing:-.055em;
+  text-wrap:balance;
+}
+.reading .article-header .lead,.reading .quick>p {max-width:65ch}
+.reading .article-body {overflow-wrap:anywhere}
+.reading .article-body p {font-size:clamp(1rem,1.3vw,1.16rem);line-height:1.75}
+.reading .article-body h2 {margin:0 0 16px;letter-spacing:-.035em}
+.reading .article-body h2,.reading #demo {scroll-margin-top:36px}
+.reading .article-cover {max-height:490px;object-fit:contain!important;background:#102b24}
+.reading .reading-index {display:flex;gap:6px;flex-wrap:wrap;margin:24px 0}
+.reading-index a {padding:6px 12px;border-radius:12px;text-decoration:none;background:#fff}
+.reading-index a:hover,.reading-index a[aria-current] {background:#d3ec85;color:#102b24}
+.reading :focus-visible {outline:3px solid #198677;outline-offset:4px}
+.reading .chapter {padding:30px 0;border-top:1px solid #bdcec5;min-width:0}
+.reading .chapter>:last-child {margin-bottom:0}
+.reading .experiment {
+  margin:0;
+  position:relative;
+  isolation:isolate;
+  background:radial-gradient(circle at var(--light-x,75%) var(--light-y,20%),#265c58,transparent 55%),#0c2725;
+  box-shadow:0 22px 50px #173a3020;
+}
+.reading .experiment h2 {font-size:1.25rem;border-color:#ffffff30}
+.reading .experiment img {object-fit:contain;max-height:380px;transform:none}
+.reading .experiment .preview {min-height:110px;padding:8px}
+.reading .experiment output {font-size:1rem}
+.reading .experiment button {min-height:46px}
+.reading .guide-art {border-radius:20px;aspect-ratio:16/9;object-fit:contain;height:auto}
+.reading .frame {margin:0;background:white;padding:14px;border-radius:18px}
+.reading .frame img {width:100%;border-radius:10px;max-height:440px;object-fit:contain}
+.reading .frame figcaption {padding-top:10px;font-size:.94rem}
+.reading .progress {position:fixed;inset:0 0 auto;height:4px;transform-origin:left;background:#94d349;z-index:10}
+.reading canvas {width:100%;height:auto;border-radius:14px;display:block}
+.reading .experiment:has(canvas) img,.reading .experiment:has(canvas) .preview {display:none}
+.reading .experiment .example-note {font-size:.84rem;color:#c0d8cf;margin:8px 0}
+@media(min-width:1000px){
+  .reading .article-header {display:grid;grid-template-columns:1.2fr 1fr;gap:14px 5vw;align-items:center}
+  .reading .article-header h1 {grid-row:span 4}
+  .reading .article-header .lead {margin:0}
+  .reading .article-body:has(.chapter) {display:grid;grid-template-columns:minmax(170px,20%) minmax(0,1fr);column-gap:5%;align-items:start}
+  .reading .article-body:has(.chapter)>* {grid-column:2;min-width:0}
+  .reading .article-body:has(.chapter)>.reading-index {grid-column:1;grid-row:1/span 2;position:sticky;top:24px;display:grid;max-height:85vh;overflow:auto;margin:0}
+  .reading .quick:has(.chapter)>.reading-index {grid-row:4/span 2}
+  .reading .quick:has(.chapter)>h1,.reading .quick:has(.chapter)>p {grid-column:1/-1}
+  .reading .quick:has(.chapter)>h1 {grid-row:1;max-width:24ch}
+  .reading .quick:has(.chapter)>p:has(time) {grid-row:2}
+  .reading .quick:has(.chapter)>p:not(:has(time)) {grid-row:3}
+  .reading .quick:has(.chapter):has(.guide-art)>h1,
+  .reading .quick:has(.chapter):has(.guide-art)>p {max-width:48%}
+  .reading .quick:has(.chapter):has(.guide-art)>h1 {font-size:clamp(2rem,4vw,4rem)}
+  .reading .quick:has(.chapter)>.guide-art {
+    grid-column:1/-1;
+    grid-row:1/span 3;
+    justify-self:end;
+    width:47%;
+    align-self:center;
+  }
+  .reading .chapter:has(.experiment,.frame) {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px 4%;align-items:start}
+  .reading .chapter:has(.experiment,.frame)>h2 {grid-column:1/-1}
+  .reading .chapter:has(.experiment,.frame)>:not(h2,.experiment,.frame) {grid-column:1}
+  .reading .chapter .experiment,.reading .chapter .frame {grid-column:2;grid-row:2/span 3}
+  .reading .chapter .frame+.frame,.reading .chapter .frame+.experiment {grid-row:auto}
+  .reading .chapter:has(.frame) .frame,.reading .chapter:has(.frame) .experiment {grid-row:auto}
+  .reading .chapter:not(:has(.experiment,.frame)) {max-width:76ch}
+}
+@media(max-width:700px){
+  .reading .reading-index {font-size:.85rem}
+  .reading .chapter .experiment,.reading .frame {margin:18px 0}
+  .reading .experiment .steps {grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  html:has(.reading) {scroll-behavior:auto}
+  .reading * {animation:none!important;transition:none!important}
+  .reading .progress {display:none}
+}

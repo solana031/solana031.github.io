@@ -6,21 +6,21 @@
 <link rel="canonical" href="https://www.reposnews.com/en/repositories/nextcloud-server/">
 <link rel="alternate" hreflang="es" href="https://www.reposnews.com/es/repositorios/nextcloud-server/"><link rel="alternate" hreflang="en" href="https://www.reposnews.com/en/repositories/nextcloud-server/">
 <link rel="icon" href="/media/reposnews/favicon.svg"><link rel="stylesheet" href="/media/reposnews/editorial.css"><link rel="stylesheet" href="/media/reposnews/directory.css">
-<link rel="stylesheet" href="/media/reposnews/experimento.css"><script defer src="/media/reposnews/experimento.js"></script></head><body><main class="directory">
+<link rel="stylesheet" href="/media/reposnews/experimento.css"><script defer src="/media/reposnews/experimento.js"></script><link rel="stylesheet" href="/media/reposnews/lectura.css"><script defer src="/media/reposnews/lectura.js"></script></head><body class="reading"><main class="directory">
 <nav><a href="/en/">ReposNews</a> · <a href="/en/repositories/">Repositories</a> · <a href="/es/repositorios/nextcloud-server/" lang="es">Español</a></nav>
-<article class="article-body" style="max-width:760px;overflow-wrap:anywhere;line-height:1.75">
-<h1>Nextcloud · Share files from your own server</h1><section class="experiment" aria-label="Explore the example" data-details="[&quot;Start with Document&quot;,&quot;Document → Share read-only&quot;,&quot;Document → Share read-only → Revoke access&quot;]">
+<article class="article-body quick"><nav class="reading-index" aria-label="In this guide"><a href="#parte-0">Installation</a><a href="#parte-1">Suggested test</a><a href="#parte-2">What to consider</a><a href="#demo">Interactive example</a></nav>
+<h1>Nextcloud · Share files from your own server</h1><img class="guide-art" src="/media/reposnews/caso-nextcloud-server-en.webp" width="1280" height="720" loading="lazy" alt="Document → Share read-only → Revoke access"><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
+<p>Nextcloud centralizes group files on a server. Clients sync changes and the web interface lets you share individual folders.</p>
+<h2 id="parte-0">Installation</h2><p>Choose the server package or a ready-made image from the installation page. Set up persistent storage, HTTPS and a test account.</p><p><a href="https://nextcloud.com/install/#instructions-server">Setup documentation</a></p>
+<h2 id="parte-1">Suggested test</h2><section class="experiment" id="demo" data-project="nextcloud-server" aria-label="Explore the example" data-details="[&quot;Start with Document&quot;,&quot;Document → Share read-only&quot;,&quot;Document → Share read-only → Revoke access&quot;]">
       <h2>Explore the example</h2>
-      <img src="/media/reposnews/caso-nextcloud-server-en.webp" width="1280" height="720" loading="lazy" alt="Document → Share read-only → Revoke access">
+      
       <div class="demo" aria-hidden="true"><span>Document</span> → <span>Share read-only</span> → <span>Revoke access</span></div>
       <div class="track" aria-hidden="true"><span></span></div>
       <div class="steps"><button type="button" aria-pressed="true">Document</button><button type="button" aria-pressed="false">Share read-only</button><button type="button" aria-pressed="false">Revoke access</button></div>
       <output aria-live="polite">Start with Document</output>
-    </section><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
-<p>Nextcloud centralizes group files on a server. Clients sync changes and the web interface lets you share individual folders.</p>
-<h2>Installation</h2><p>Choose the server package or a ready-made image from the installation page. Set up persistent storage, HTTPS and a test account.</p><p><a href="https://nextcloud.com/install/#instructions-server">Setup documentation</a></p>
-<h2>Suggested test</h2><p>Upload a sample document and share it read-only with a second account. Try editing, revoke access and reopen the link as that account.</p>
-<h2>What to consider</h2><p>Sync can propagate deletions. Keep independent backups of files and the database.</p>
+    </section><p>Upload a sample document and share it read-only with a second account. Try editing, revoke access and reopen the link as that account.</p>
+<h2 id="parte-2">What to consider</h2><p>Sync can propagate deletions. Keep independent backups of files and the database.</p>
 <p><a href="https://github.com/nextcloud/server">nextcloud/server</a> · <a href="https://raw.githubusercontent.com/nextcloud/screenshots/master/nextcloud-hub-25-files.png">Project demo or resources</a></p>
 <p>Documentation review. The exercise is a suggested way to test the software.</p></article>
 <footer><a href="/en/about/">About</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy</a> · <a href="/en/cookies/">Cookies</a> · <a href="/en/legal/">Legal</a></footer>
