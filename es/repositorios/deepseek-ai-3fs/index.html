@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3FS · Entender el almacenamiento distribuido de DeepSeek · ReposNews</title><meta name="description" content="Entender el almacenamiento distribuido de DeepSeek. En un entorno Linux de laboratorio, clona deepseek-ai/3FS, inicializa los submódulos con git submodule update --init --recursive y revisa las dependencias de FoundationDB y FUSE. Sigue la sección de compilación con CMake y Clang.">
+<meta name="robots" content="index,follow"><meta name="google-adsense-account" content="ca-pub-4119869448727531">
+<link rel="canonical" href="https://www.reposnews.com/es/repositorios/deepseek-ai-3fs/">
+<link rel="alternate" hreflang="es" href="https://www.reposnews.com/es/repositorios/deepseek-ai-3fs/"><link rel="alternate" hreflang="en" href="https://www.reposnews.com/en/repositories/deepseek-ai-3fs/">
+<link rel="icon" href="/media/reposnews/favicon.svg"><link rel="stylesheet" href="/media/reposnews/editorial.css"><link rel="stylesheet" href="/media/reposnews/directory.css">
+<link rel="stylesheet" href="/media/reposnews/experimento.css"><script defer src="/media/reposnews/experimento.js"></script></head><body><main class="directory">
+<nav><a href="/es/">ReposNews</a> · <a href="/es/repositories/">Repositorios</a> · <a href="/en/repositories/deepseek-ai-3fs/" lang="en">English</a></nav>
+<article class="article-body" style="max-width:760px;overflow-wrap:anywhere;line-height:1.75">
+<h1>3FS · Entender el almacenamiento distribuido de DeepSeek</h1><section class="experiment" aria-label="Explora el ejemplo" data-details="[&quot;Punto de partida · Lote de datos&quot;,&quot;Lote de datos → Lecturas paralelas&quot;,&quot;Lote de datos → Lecturas paralelas → Medir caudal&quot;]">
+      <h2>Explora el ejemplo</h2>
+      <img src="/media/reposnews/caso-deepseek-ai-3fs.webp" width="960" height="480" loading="lazy" alt="Lote de datos → Lecturas paralelas → Medir caudal">
+      <div class="demo" aria-hidden="true"><span>Lote de datos</span> → <span>Lecturas paralelas</span> → <span>Medir caudal</span></div>
+      <div class="track" aria-hidden="true"><span></span></div>
+      <div class="steps"><button type="button" aria-pressed="true">Lote de datos</button><button type="button" aria-pressed="false">Lecturas paralelas</button><button type="button" aria-pressed="false">Medir caudal</button></div>
+      <output aria-live="polite">Punto de partida · Lote de datos</output>
+    </section><p>ReposNews · <time datetime="2026-12-29">2026-12-29</time></p>
+<p>Fire-Flyer File System reparte datos entre servidores con discos rápidos y redes de alto rendimiento. Su objetivo es alimentar cargas que leen grandes conjuntos de datos en paralelo.</p>
+<h2>Instalación</h2><p>En un entorno Linux de laboratorio, clona deepseek-ai/3FS, inicializa los submódulos con git submodule update --init --recursive y revisa las dependencias de FoundationDB y FUSE. Sigue la sección de compilación con CMake y Clang.</p><p><a href="https://github.com/deepseek-ai/3FS#readme">Documentación de instalación</a></p>
+<h2>Prueba propuesta</h2><p>Compara los gráficos de clientes y servidores del ensayo GraySort. Anota qué mide cada eje y qué equipo se utilizó. Para dimensionar un sistema, calcula cuánto tardaría en leerse un terabyte a la tasa sostenida observada.</p>
+<h2>Qué tener en cuenta</h2><p>Compilar el código no crea un clúster. La red y la concurrencia condicionan el rendimiento y los resultados del autor no se trasladan a un portátil.</p>
+<p><a href="https://github.com/deepseek-ai/3FS">deepseek-ai/3FS</a> · <a href="https://github.com/deepseek-ai/3FS/blob/main/docs/images/gray_sort_server.png">Demostración o material del proyecto</a></p>
+<p>Revisión documental. El ejercicio es una propuesta para comprobar el funcionamiento.</p></article>
+<footer><a href="/es/about/">Acerca de</a> · <a href="/es/contact/">Contacto</a> · <a href="/es/privacy/">Privacidad</a> · <a href="/es/cookies/">Cookies</a> · <a href="/es/legal/">Legal</a></footer>
+</main></body></html>
