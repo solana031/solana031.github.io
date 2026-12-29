@@ -3,10 +3,29 @@ for (const panel of document.querySelectorAll('.experiment')) {
   const nodes = [...panel.querySelectorAll('.demo span')];
   const output = panel.querySelector('output');
   const steps = JSON.parse(panel.dataset.details);
+  const picture = panel.querySelector('img');
+  const preview = document.createElement('div');
+  preview.className = 'preview';
+  preview.setAttribute('aria-hidden', 'true');
+  panel.querySelector('.demo').replaceWith(preview);
+  const label = document.createElement('strong');
+  preview.append(label);
+  const story = buttons.map(button => button.textContent);
+  const isList = story[1].includes('☐');
+  const isRequest = story[0] === 'GET /';
+  const isScale = story[0] === '640 × 480';
   function select(index) {
     panel.dataset.step = index;
     buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
-    nodes.forEach((node, i) => node.classList.toggle('current', i === index));
+    if (picture) picture.dataset.frame = index;
+    preview.dataset.frame = index;
+    label.textContent = story[index];
+    if (isList && index) label.textContent = index === 1 ? '☐ '+story[1].split(' ')[0] : '☑ '+story[2].split(' ')[0];
+    if (isRequest) label.textContent = ['GET /', 'read_root()', 'HTTP 200 · {"message":"Hello"}'][index];
+    if (isScale) {
+      preview.classList.add('scale');
+      label.textContent = story[index];
+    }
     output.textContent = steps[index];
   }
   buttons.forEach((button,i) => button.addEventListener('click', () => select(i)));

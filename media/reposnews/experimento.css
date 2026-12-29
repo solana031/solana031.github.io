@@ -44,3 +44,24 @@
 @media(max-width:520px){.experiment .steps{grid-template-columns:1fr}.experiment .track{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.experiment *{transition:none!important;animation:none!important}.experiment img,.experiment .demo .current{transform:none}}
 pre { max-width:100%; overflow:auto; } pre code { white-space:pre-wrap; overflow-wrap:anywhere; }
+.experiment .preview {
+  display:grid;
+  place-items:center;
+  padding:1rem;
+  min-height:110px;
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+.experiment .preview strong {
+  padding:.65rem 1.2rem;
+  border:1px solid #6c9085;
+  border-radius:12px;
+  transition:background .3s, color .3s, transform .3s;
+}
+.experiment .preview[data-frame="1"] strong {background:#235847}
+.experiment .preview[data-frame="2"] strong {background:#d3ec85;color:#102b24}
+.experiment .preview.scale {min-height:180px}
+.experiment .scale strong {width:120px;aspect-ratio:4/3;display:grid;place-items:center;font-size:.8rem}
+.experiment .scale[data-frame="2"] strong {transform:scale(1.6)}
+.experiment img[data-frame="1"] {filter:brightness(1.08)}
+@media(prefers-reduced-motion:reduce){.experiment .scale[data-frame="2"] strong{transform:none;width:192px}}
