@@ -48,3 +48,16 @@
 .pager-tabs a[aria-current]{background:var(--accent);border-color:var(--accent);color:#fff}
 .pager-count{margin-left:8px;font-size:.9rem;opacity:.7}
 @media(max-width:900px){.pager-arrow{display:none!important}}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .card-visual:has(img[src*="caso-"])::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    background:linear-gradient(115deg,transparent 30%,#c6fff124 49%,transparent 65%);
+    transform:translateX(-110%);
+    transition:transform .75s ease;
+  }
+  .card-visual:hover::after,.card-visual:focus-visible::after {transform:translateX(110%)}
+  .card-visual:hover img[src*="caso-"] {transform:scale(1.035);filter:brightness(1.08)}
+}

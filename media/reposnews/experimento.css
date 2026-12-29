@@ -65,3 +65,8 @@ pre { max-width:100%; overflow:auto; } pre code { white-space:pre-wrap; overflow
 .experiment .scale[data-frame="2"] strong {transform:scale(1.6)}
 .experiment img[data-frame="1"] {filter:brightness(1.08)}
 @media(prefers-reduced-motion:reduce){.experiment .scale[data-frame="2"] strong{transform:none;width:192px}}
+.experiment img[src*="caso-"] {aspect-ratio:16/9}
+@media(prefers-reduced-motion:no-preference) {
+  .experiment img[src*="caso-"] {transition:transform .3s ease,filter .3s ease}
+  .experiment img[data-frame="2"] {filter:brightness(1.12) saturate(1.18)}
+}
