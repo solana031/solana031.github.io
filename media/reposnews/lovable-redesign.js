@@ -31,7 +31,7 @@ if (scenes[project]) {
   canvas.width = 480;
   canvas.height = 270;
   canvas.setAttribute('aria-hidden','true');
-  panel.querySelector('h2').after(canvas);
+  panel.querySelector('.track').before(canvas);
   const note = document.createElement('p');
   note.className = 'example-note';
   note.textContent = spanish ? 'Simulación de ReposNews · Elige un paso' : 'ReposNews simulation · Choose a step';

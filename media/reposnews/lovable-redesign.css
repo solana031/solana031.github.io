@@ -1430,7 +1430,7 @@ footer nav a {
 [hidden] {display:none!important} @media(max-width:760px){.site-menu:not(:popover-open){display:none}.site-menu:popover-open{display:grid}}
 
 .experiment canvas {width:100%;height:auto;display:block;border-radius:var(--round-m)}
-.experiment:has(canvas) img,.experiment:has(canvas) .preview {display:none}
+.experiment:has(canvas) > img,.experiment:has(canvas) .preview {display:none}
 .example-note {font-size:.875rem;color:var(--site-dark-text)}
 .article-main .experiment {margin:24px 0}
 .article-main .experiment + .article-body {margin-top:0}
@@ -1453,3 +1453,28 @@ footer nav a {
 @media (max-width:760px) {
   .site-menu.open {display:flex}
 }
+
+.repo-facts {scroll-margin-top:16px}
+.repo-facts dd {overflow-wrap:anywhere}
+.experiment .real-demo {margin:0 0 18px}
+.experiment .real-demo img,.experiment:has(canvas) .real-demo img {
+  display:block;
+  aspect-ratio:auto;
+  object-fit:contain;
+  max-height:520px;
+  transform:none;
+  background:#0b211c;
+}
+.experiment .real-demo figcaption,.experiment .source-example p {
+  margin:10px 0;
+  color:var(--site-dark-text);
+  font-size:.875rem;
+}
+.article-body .experiment a:not(.btn) {color:var(--site-lime);text-decoration-color:currentColor}
+.experiment .source-link {display:block;margin-bottom:16px}
+.experiment .source-example pre {white-space:pre-wrap;overflow-wrap:anywhere}
+.experiment .source-example code {color:inherit}
+.experiment .real-demo a {display:block}
+.experiment .real-demo a:focus-visible {outline-offset:3px}
+.experiment .real-demo + canvas {margin-top:16px}
+.experiment .preview {min-height:0}
